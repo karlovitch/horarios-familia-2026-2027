@@ -3313,7 +3313,7 @@
     },
     {
       "date": "2026-12-20",
-      "start": null,
+      "start": "2026-12-20T20:00:00Z",
       "entity": "Real Madrid",
       "sport": "Futebol",
       "home": "RC Deportivo",
@@ -3326,7 +3326,7 @@
     },
     {
       "date": "2026-12-20",
-      "start": null,
+      "start": "2026-12-20T20:00:00Z",
       "entity": "Real Madrid",
       "sport": "Futebol",
       "home": "Deportivo",
