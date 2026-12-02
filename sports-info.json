@@ -3249,7 +3249,8 @@
       "location": "Anfield, Liverpool, Reino Unido",
       "channel": "Transmissão a confirmar",
       "match_url": null,
-      "source_url": "https://www.zerozero.pt/equipa/fc-porto/agenda?agenda_zz=0&date=2026-09-19&grp=&id_compet=0&id_equipa=9&op=std"
+      "source_url": "https://www.zerozero.pt/equipa/fc-porto/agenda?agenda_zz=0&date=2026-09-19&grp=&id_compet=0&id_equipa=9&op=std",
+      "flashscore_mid": "dpzlSWEc"
     },
     {
       "date": "2026-12-09",
@@ -3262,7 +3263,8 @@
       "location": "Emirates Stadium",
       "channel": "DAZN Portugal",
       "match_url": null,
-      "source_url": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-masculino"
+      "source_url": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-masculino",
+      "flashscore_mid": "2BEZlZ4D"
     },
     {
       "date": "2026-12-10",
