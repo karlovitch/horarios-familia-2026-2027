@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T03:47:29+00:00",
+  "generated_at": "2026-12-04T05:12:09+00:00",
   "dates": {
     "2026-01-01": {
       "date": "2026-01-01",
@@ -5054,18 +5054,13 @@
       "european_days": [],
       "portugal_days": [],
       "local_days": [],
-      "saint_hagiographies": [
-        {
-          "name": "s joao damasceno presbitero e doutor da igreja.html",
-          "url": "https://www.vaticannews.va/pt/santo-do-dia/12/04/s--joao-damasceno--presbitero-e-doutor-da-igreja.html"
-        }
-      ],
-      "liturgical_day": "Sexta-feira da semana I",
-      "saints": [
-        "S. João Damasceno, presbítero e doutor da Igreja – MF"
-      ],
-      "gospel": "Mt 9, 27-31",
-      "liturgy_url": "https://liturgia.pt/liturgiadiaria/dia.php?data=2026-12-4"
+      "saint_hagiographies": [],
+      "liturgical_day": "",
+      "saints": [],
+      "gospel": "",
+      "liturgy_url": "https://liturgia.pt/liturgiadiaria/dia.php?data=2026-12-4",
+      "passo_page_url": "https://passo-a-rezar.net/reprodutor/2026-12-04",
+      "passo_audio_url": "https://rezando.es/public/passoarezar/oraciones/2325/o.mp3"
     },
     "2026-12-05": {
       "date": "2026-12-05",
