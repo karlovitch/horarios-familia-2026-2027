@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T04:47:02.883191+00:00",
+  "generated_at": "2026-12-05T12:36:01.046413+00:00",
   "dates": {
     "01-01": {
       "world": [
@@ -46494,7 +46494,128 @@
       ]
     },
     "12-05": {
-      "world": [],
+      "world": [
+        {
+          "year": "1033",
+          "text": "O terremoto no Vale do Rift do Jordão destrói várias cidades em todo o Levante, desencadeia um tsunami e mata milhares de pessoas.",
+          "source_url": "https://pt.wikipedia.org/wiki/5_de_dezembro"
+        },
+        {
+          "year": "1082",
+          "text": "Raimundo Berengário II de Barcelona é assassinado.",
+          "source_url": "https://pt.wikipedia.org/wiki/5_de_dezembro"
+        },
+        {
+          "year": "1456",
+          "text": "O primeiro de dois terremotos medindo M w 7,2 atinge a Itália , causando destruição extrema e matando mais de 70 000 pessoas. [ 1 ]",
+          "source_url": ""
+        },
+        {
+          "year": "1484",
+          "text": "O Papa Inocêncio VIII emite a Summis Desiderantis Affectibus , uma bula pontifícia na qual nomeia Heinrich Kraemer e James Sprenger como inquisidores para erradicar a alegada bruxaria na Alemanha.",
+          "source_url": "https://pt.wikipedia.org/wiki/5_de_dezembro"
+        },
+        {
+          "year": "1492",
+          "text": "Cristóvão Colombo se torna o primeiro europeu a pisar na ilha de Hispaniola (atual Haiti e República Dominicana ).",
+          "source_url": "https://pt.wikipedia.org/wiki/5_de_dezembro"
+        },
+        {
+          "year": "1496",
+          "text": "O rei Dom Manuel I assina o decreto de expulsão dos mouros e judeus de Portugal . [ 2 ]",
+          "source_url": "https://pt.wikipedia.org/wiki/5_de_dezembro"
+        },
+        {
+          "year": "1560",
+          "text": "Carlos IX de treze anos de idade, torna-se rei da França, com a rainha-mãe Catarina de Médici como regente.",
+          "source_url": "https://pt.wikipedia.org/wiki/Catarina_de_M%C3%A9dici"
+        },
+        {
+          "year": "1570",
+          "text": "Promulgada a Missa Tridentina pelo Papa Pio V .",
+          "source_url": "https://pt.wikipedia.org/wiki/1570"
+        },
+        {
+          "year": "1578",
+          "text": "Sir Francis Drake , depois de navegar pelo Estreito de Magalhães invade Valparaíso . [ 3 ]",
+          "source_url": "https://pt.wikipedia.org/wiki/5_de_dezembro"
+        },
+        {
+          "year": "1792",
+          "text": "Começa, na Assembleia Nacional, o julgamento do rei Luis XVI , durante a Revolução Francesa .",
+          "source_url": "https://pt.wikipedia.org/wiki/Revolu%C3%A7%C3%A3o_Francesa"
+        },
+        {
+          "year": "1812",
+          "text": "Napoleão Bonaparte abandona seu exército em difíceis condições na Rússia e retorna a Paris .",
+          "source_url": "https://pt.wikipedia.org/wiki/5_de_dezembro"
+        },
+        {
+          "year": "1848",
+          "text": "Corrida do ouro na Califórnia : em uma mensagem ao Congresso dos Estados Unidos , o presidente dos Estados Unidos, James K. Polk , confirma que grandes quantidades de ouro foram descobertas na Califórnia .",
+          "source_url": "https://pt.wikipedia.org/wiki/5_de_dezembro"
+        },
+        {
+          "year": "1889",
+          "text": "A Família Imperial Brasileira chega a Lisboa após deixar o Brasil devido à Proclamação da República , marcando o fim do Império do Brasil .",
+          "source_url": "https://pt.wikipedia.org/wiki/Rio_Grande_do_Sul"
+        },
+        {
+          "year": "1904",
+          "text": "A esquadra russa é destruída em Port Arthur pelos japoneses. O Japão sairia vencedor da guerra contra a Rússia .",
+          "source_url": "https://pt.wikipedia.org/wiki/5_de_dezembro"
+        },
+        {
+          "year": "1908",
+          "text": "É fundada a Cruz Vermelha no Brasil .",
+          "source_url": "https://pt.wikipedia.org/wiki/Cruz_Vermelha_Brasileira"
+        },
+        {
+          "year": "1914",
+          "text": "Inicia-se a Expedição Imperial Transantártica na tentativa de fazer a primeira travessia terrestre da Antártida . [ 4 ]",
+          "source_url": "https://pt.wikipedia.org/wiki/Expedi%C3%A7%C3%A3o_Transant%C3%A1rtica_Imperial"
+        },
+        {
+          "year": "1917",
+          "text": "Golpe de Estado de Dezembro de 1917 que desembocaria na assunção do poder (governo e presidência) por parte de Sidónio Pais , em Portugal .",
+          "source_url": "https://pt.wikipedia.org/wiki/5_de_dezembro"
+        },
+        {
+          "year": "1931",
+          "text": "Catedral de Cristo Salvador em Moscou é destruída por uma ordem do secretário-geral do Partido Comunista da União Soviética , Josef Stalin .",
+          "source_url": "https://pt.wikipedia.org/wiki/Josef_Stalin"
+        },
+        {
+          "year": "1934",
+          "text": "Crise da Abissínia : tropas italianas atacam Wal Wal na Abissínia , levando quatro dias para capturar a cidade.",
+          "source_url": "https://pt.wikipedia.org/wiki/5_de_dezembro"
+        },
+        {
+          "year": "1936",
+          "text": "A União Soviética adota uma nova constituição e a República Socialista Soviética Quirguiz é criada como uma República da União Soviética.",
+          "source_url": "https://pt.wikipedia.org/wiki/Uni%C3%A3o_Sovi%C3%A9tica"
+        },
+        {
+          "year": "1943",
+          "text": "Segunda Guerra Mundial: forças aéreas aliadas começam a atacar as bases secretas de armas da Alemanha na Operação Crossbow .",
+          "source_url": "https://pt.wikipedia.org/wiki/Guerra_do_Pac%C3%ADfico"
+        },
+        {
+          "year": "1944",
+          "text": "Segunda Guerra Mundial: tropas Aliadas tomam Ravena na Itália .",
+          "source_url": "https://pt.wikipedia.org/wiki/5_de_dezembro"
+        },
+        {
+          "year": "1945",
+          "text": "Segunda Guerra Mundial: o Voo 19 , uma esquadrilha de cinco aviões Grumman TBF Avenger , desaparece no Triângulo das Bermudas , em um dos mistérios da aviação mais famosos da história.",
+          "source_url": "https://pt.wikipedia.org/wiki/5_de_dezembro"
+        },
+        {
+          "year": "1946",
+          "text": "Nova Iorque é eleita sede permanente das Nações Unidas .",
+          "source_url": "https://pt.wikipedia.org/wiki/Fundo_das_Na%C3%A7%C3%B5es_Unidas_para_a_Inf%C3%A2ncia"
+        }
+      ],
       "portugal": [
         {
           "year": "1930",
