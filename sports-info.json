@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T21:38:09.404357+00:00",
+  "generated_at": "2026-12-05T11:46:00.115342+00:00",
   "timezone_note": "Horas apresentadas na app no fuso horário local do dispositivo. Durante jogos de futebol, o resultado/estado é atualizado a partir do Flashscore; resultados finais ficam guardados.",
   "sources": [
     "https://www.zerozero.pt/equipa/fc-porto/agenda",
@@ -3332,8 +3332,21 @@
       "away": "Real Madrid",
       "competition": "Copa del Rey",
       "location": "Estadio Municipal Adolfo Suárez",
-      "channel": "DAZN Portugal",
+      "channel": "Transmissão em Portugal a confirmar",
       "stream_url": null,
+      "match_url": null,
+      "source_url": "https://www.laliga.com/en-ES/clubs/real-madrid/next-matches"
+    },
+    {
+      "date": "2026-12-17",
+      "start": "2026-12-17T20:00:00Z",
+      "entity": "Real Madrid",
+      "sport": "Futebol",
+      "home": "Real Ávila",
+      "away": "Real Madrid",
+      "competition": "Copa del Rey",
+      "location": "Estadio Municipal Adolfo Suárez",
+      "channel": "DAZN Portugal",
       "match_url": null,
       "source_url": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-masculino"
     },
@@ -3365,6 +3378,19 @@
     },
     {
       "date": "2027-01-03",
+      "start": "2027-01-03T15:15:00Z",
+      "entity": "Real Madrid",
+      "sport": "Futebol",
+      "home": "Real Madrid",
+      "away": "Getafe",
+      "competition": "La Liga",
+      "location": "Estadio Santiago Bernabéu, Madrid, Espanha",
+      "channel": "DAZN Portugal",
+      "match_url": null,
+      "source_url": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-masculino"
+    },
+    {
+      "date": "2027-01-03",
       "start": null,
       "entity": "Real Madrid",
       "sport": "Futebol",
@@ -3375,19 +3401,6 @@
       "channel": "DAZN Portugal",
       "match_url": null,
       "source_url": "https://www.laliga.com/en-ES/clubs/real-madrid/next-matches"
-    },
-    {
-      "date": "2027-01-03",
-      "start": null,
-      "entity": "Real Madrid",
-      "sport": "Futebol",
-      "home": "Real Madrid",
-      "away": "Getafe",
-      "competition": "La Liga",
-      "location": "Estadio Santiago Bernabéu, Madrid, Espanha",
-      "channel": "DAZN Portugal",
-      "match_url": null,
-      "source_url": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-masculino"
     },
     {
       "date": "2027-01-10",
