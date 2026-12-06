@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T17:30:10.933620+00:00",
+  "generated_at": "2026-12-06T23:35:02.670042+00:00",
   "timezone_note": "Horas apresentadas na app no fuso horário local do dispositivo. Durante jogos de futebol, o resultado/estado é atualizado a partir do Flashscore; resultados finais ficam guardados.",
   "sources": [
     "https://www.zerozero.pt/equipa/fc-porto/agenda",
@@ -48,7 +48,7 @@
     {
       "url": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-masculino",
       "ok": true,
-      "events_found": 11
+      "events_found": 12
     },
     {
       "url": "https://www.zerozero.pt/competicao/mundial-hoquei-patins",
@@ -3242,6 +3242,19 @@
       "home_score": 1,
       "away_score": 1,
       "status": "finished"
+    },
+    {
+      "date": "2026-12-07",
+      "start": "2026-12-07T11:00:00Z",
+      "entity": "Real Madrid",
+      "sport": "Futebol",
+      "home": "El Real Madrid-Getafe se jugará el domingo, 3 de enero, a las 16:15 h",
+      "away": "Próximos eventos",
+      "competition": "Champions League",
+      "location": "Ciudad Real Madrid",
+      "channel": "SPORT TV / DAZN / LiveMode (Portugal; operador do jogo a confirmar)",
+      "match_url": null,
+      "source_url": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-masculino"
     },
     {
       "date": "2026-12-09",
