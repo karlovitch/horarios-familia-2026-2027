@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T15:28:52+00:00",
+  "generated_at": "2026-12-09T17:54:29+00:00",
   "dates": {
     "2026-01-01": {
       "date": "2026-01-01",
@@ -5128,18 +5128,13 @@
         "Dia Nacional da Pessoa com Deficiência"
       ],
       "local_days": [],
-      "saint_hagiographies": [
-        {
-          "name": "s joao diogo cuauhtlatoatzin.html",
-          "url": "https://www.vaticannews.va/pt/santo-do-dia/12/09/s--joao-diogo-cuauhtlatoatzin.html"
-        }
-      ],
-      "liturgical_day": "Quarta-feira da semana II",
-      "saints": [
-        "S. João Diogo – MF"
-      ],
-      "gospel": "Mt 11, 28-30",
-      "liturgy_url": "https://liturgia.pt/liturgiadiaria/dia.php?data=2026-12-9"
+      "saint_hagiographies": [],
+      "liturgical_day": "",
+      "saints": [],
+      "gospel": "",
+      "liturgy_url": "https://liturgia.pt/liturgiadiaria/dia.php?data=2026-12-9",
+      "passo_page_url": "https://passo-a-rezar.net/reprodutor/2026-12-09",
+      "passo_audio_url": "https://rezando.es/public/passoarezar/oraciones/2330/o.mp3"
     },
     "2026-12-10": {
       "date": "2026-12-10",
