@@ -1,14 +1,21 @@
 using Microsoft.Web.WebView2.Core;
 using Microsoft.Web.WebView2.WinForms;
 using System.Diagnostics;
+using System.Runtime.InteropServices;
 
 namespace HorariosFamilia.Windows;
 
 internal static class Program
 {
+    private const string AppUserModelId = "HorariosFamilia.Windows";
+
+    [DllImport("shell32.dll", CharSet = CharSet.Unicode, ExactSpelling = true)]
+    private static extern int SetCurrentProcessExplicitAppUserModelID(string appId);
+
     [STAThread]
     private static void Main(string[] args)
     {
+        SetCurrentProcessExplicitAppUserModelID(AppUserModelId);
         ApplicationConfiguration.Initialize();
         var agendaKey = args
             .FirstOrDefault(a => a.StartsWith("--agenda-key=", StringComparison.OrdinalIgnoreCase))
@@ -34,6 +41,14 @@ internal sealed class MainForm : Form
     {
         _initialAgendaKey = string.IsNullOrWhiteSpace(initialAgendaKey) ? null : initialAgendaKey.Trim();
         Text = "Horários Família";
+        using (var iconStream = typeof(MainForm).Assembly.GetManifestResourceStream("HorariosFamilia.Windows.AppIcon"))
+        {
+            if (iconStream is not null)
+            {
+                using var appIcon = new Icon(iconStream);
+                Icon = (Icon)appIcon.Clone();
+            }
+        }
         StartPosition = FormStartPosition.CenterScreen;
         ClientSize = new Size(1280, 820);
         MinimumSize = new Size(900, 620);

@@ -9,7 +9,7 @@
     <RootNamespace>HorariosFamilia.Windows</RootNamespace>
     <AssemblyName>HorariosFamilia</AssemblyName>
     <ApplicationIcon>app.ico</ApplicationIcon>
-    <Version>1.1.0</Version>
+    <Version>1.1.1</Version>
     <Company>Horários Família</Company>
     <Product>Horários Família</Product>
     <Description>Aplicação Windows dos Horários Família 2026–2027</Description>
@@ -24,6 +24,7 @@
   </PropertyGroup>
 
   <ItemGroup>
+    <EmbeddedResource Include="app.ico" LogicalName="HorariosFamilia.Windows.AppIcon" />
     <PackageReference Include="Microsoft.Web.WebView2" Version="1.0.4191.47" />
   </ItemGroup>
 
