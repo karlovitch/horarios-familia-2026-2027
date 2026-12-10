@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T01:56:24.409830+00:00",
+  "generated_at": "2026-12-10T05:02:32.754168+00:00",
   "timezone_note": "Horas apresentadas na app no fuso horário local do dispositivo. Durante jogos de futebol, o resultado/estado é atualizado a partir do Flashscore; resultados finais ficam guardados.",
   "sources": [
     "https://www.zerozero.pt/equipa/fc-porto/agenda",
@@ -43,12 +43,12 @@
     {
       "url": "https://www.laliga.com/en-ES/clubs/real-madrid/next-matches",
       "ok": true,
-      "events_found": 26
+      "events_found": 25
     },
     {
       "url": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-masculino",
       "ok": true,
-      "events_found": 12
+      "events_found": 11
     },
     {
       "url": "https://www.zerozero.pt/competicao/mundial-hoquei-patins",
@@ -3282,11 +3282,11 @@
       "match_url": null,
       "source_url": "https://www.zerozero.pt/equipa/fc-porto/agenda?agenda_zz=0&date=2026-09-19&grp=&id_compet=0&id_equipa=9&op=std",
       "flashscore_mid": "dpzlSWEc",
-      "status": "scheduled",
+      "status": "finished",
       "espn_event_id": "401915369",
       "espn_league": "uefa.champions",
-      "home_score": 0,
-      "away_score": 0
+      "home_score": 1,
+      "away_score": 2
     },
     {
       "date": "2026-12-09",
@@ -3301,11 +3301,11 @@
       "match_url": null,
       "source_url": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-masculino",
       "flashscore_mid": "2BEZlZ4D",
-      "status": "scheduled",
+      "status": "finished",
       "espn_event_id": "401915367",
       "espn_league": "uefa.champions",
-      "home_score": 0,
-      "away_score": 0
+      "home_score": 2,
+      "away_score": 4
     },
     {
       "date": "2026-12-10",
@@ -3331,7 +3331,12 @@
       "location": "Oliveira de Azeméis, Portugal",
       "channel": "Transmissão a confirmar",
       "match_url": null,
-      "source_url": "https://www.zerozero.pt/equipa/oc-barcelos/agenda"
+      "source_url": "https://www.zerozero.pt/equipa/oc-barcelos/agenda",
+      "home_score": 5,
+      "away_score": 2,
+      "status": "finished",
+      "result_source_url": "https://hoqueiminhoto.blogspot.com/2026/09/?m=0",
+      "result_source_priority": 20
     },
     {
       "date": "2026-12-13",
@@ -3386,7 +3391,8 @@
       "location": "Estadio Municipal Adolfo Suárez",
       "channel": "DAZN Portugal",
       "match_url": null,
-      "source_url": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-masculino"
+      "source_url": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-masculino",
+      "flashscore_mid": "xU20ETSP"
     },
     {
       "date": "2026-12-20",
