@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T17:54:29+00:00",
+  "generated_at": "2026-12-10T19:39:56+00:00",
   "dates": {
     "2026-01-01": {
       "date": "2026-01-01",
@@ -5145,10 +5145,12 @@
       ],
       "local_days": [],
       "saint_hagiographies": [],
-      "liturgical_day": "Quinta-feira da semana II",
+      "liturgical_day": "",
       "saints": [],
-      "gospel": "Mt 11, 11-15",
-      "liturgy_url": "https://liturgia.pt/liturgiadiaria/dia.php?data=2026-12-10"
+      "gospel": "",
+      "liturgy_url": "https://liturgia.pt/liturgiadiaria/dia.php?data=2026-12-10",
+      "passo_page_url": "https://passo-a-rezar.net/reprodutor/2026-12-10",
+      "passo_audio_url": "https://rezando.es/public/passoarezar/oraciones/2331/o.mp3"
     },
     "2026-12-11": {
       "date": "2026-12-11",
