@@ -5,11 +5,11 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#1F2A44">
 <meta name="description" content="Horários da família 2026-2027">
-<link rel="manifest" href="manifest.webmanifest?v=160">
-<link rel="icon" href="favicon-64.png?v=160" type="image/png" sizes="64x64">
-<link rel="shortcut icon" href="icon-192.png?v=160" type="image/png">
-<link rel="apple-touch-icon" href="apple-touch-icon.png?v=160" sizes="180x180">
-<meta name="msapplication-TileImage" content="icon-512.png?v=160">
+<link rel="manifest" href="manifest.webmanifest?v=161">
+<link rel="icon" href="favicon-64.png?v=161" type="image/png" sizes="64x64">
+<link rel="shortcut icon" href="icon-192.png?v=161" type="image/png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png?v=161" sizes="180x180">
+<meta name="msapplication-TileImage" content="icon-512.png?v=161">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="Horários">
@@ -585,15 +585,15 @@ html[data-dayphase="night"] .feature-read-more{color:color-mix(in srgb,var(--act
   </div>
 </div>
 <div id="confettiLayer" class="confetti-layer" aria-hidden="true"></div>
-<script src="sports-info.js?v=160"></script>
-<script src="carlos-professional-events.js?v=160"></script>
+<script src="sports-info.js?v=161"></script>
+<script src="carlos-professional-events.js?v=161"></script>
 <script>
 const D={
 Carlos:{color:"#1E4F57",textColor:"#FFFFFF",days:{
 Segunda:[["08:25","09:55","10.º I","E 8"],["10:10","11:40","10.º G","E 7"],["11:50","13:20","10.º H","E 14"]],
 Terça:[["08:25","09:55","10.º G","E 7"],["10:10","11:40","8.º B","E 11"],["11:50","13:20","10.º I","E 8"],["14:20","15:50","9.º B","D 11"]],
 Quarta:[["08:25","09:55","9.º A","D 8"],["10:10","11:40","10.º G","E 7"],["11:50","13:20","10.º H","E 9"]],Quinta:[],
-Sexta:[["08:25","09:55","10.º H","E 9"],["10:55","11:40","CNL Escola","Gab. Grupo 400"],["11:50","13:20","10.º I","E 8"]]}},
+Sexta:[["08:25","09:55","10.º H","E 9"],["10:10","10:55","Tempo Remanescente Letivo","Gabinete 400"],["10:55","11:40","CNL Escola","Gab. Grupo 400"],["11:50","13:20","10.º I","E 8"]]}},
 Sandra:{color:"#4C7FBF",textColor:"#FFFFFF",days:{
 Segunda:[["09:00","10:30","Apoio educativo letivo",""],["11:00","13:00","Apoio educativo letivo",""],["14:30","15:30","Coordenação de escola",""],["15:30","16:00","Funções de âmbito organizacional",""],["16:00","17:00","Coordenação de escola",""]],
 Terça:[["09:00","10:30","Apoio educativo letivo",""],["11:00","13:00","Apoio educativo letivo",""],["14:30","15:30","Coordenação de escola",""],["15:30","16:00","Funções de âmbito organizacional",""],["16:00","17:00","Coordenação de escola",""]],
@@ -631,6 +631,7 @@ function lessonsForDay(p,d,iso){
  // O horário semanal apenas se transforma em aulas nos dias letivos efetivos.
  if(iso&&!isEffectiveSchoolDay(p,ymdDay(iso)))return [];
  const items=D[p].days[d]||[];
+ if(p==="Carlos"&&d==="Sexta"&&iso&&iso<"2026-12-04")return items.filter(e=>!(e.title==="Tempo Remanescente Letivo"&&e.start==="10:10"&&e.end==="10:55"));
  if(p!=="Carlos"||d!=="Terça"||!iso||iso>="2026-11-03")return items;
  return items.map(e=>e.title==="9.º B"&&e.start==="14:20"&&e.end==="15:50"?{...e,start:"14:25",end:"15:55"}:e);
 }
@@ -806,7 +807,7 @@ const MARGARIDA_FRIDAY_SESSIONS=[
 ];
 const SCHOOL_DAYS=["Segunda","Terça","Quarta","Quinta","Sexta"], WEEK=["Domingo","Segunda","Terça","Quarta","Quinta","Sexta","Sábado"], PEOPLE=["Leonor","Margarida","Sandra","Carlos"], DISPLAY_NAMES={Leonor:"Leonor",Margarida:"Margarida",Sandra:"Sandrinha",Carlos:"Carlos"}, START=450,END=1320;
 const MS_DAY=86400000;
-const APP_BUILD=160;
+const APP_BUILD=161;
 document.getElementById("appVersion").textContent="· v"+APP_BUILD;
 const DATA_TTL={daily:5*60*1000,sports:4*60*1000,history:12*60*60*1000};
 const UI_REFRESH={nowLine:10000,scheduleState:60000,sportsClock:1000,sportsData:60000};
