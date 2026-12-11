@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T19:39:56+00:00",
+  "generated_at": "2026-12-11T20:50:00+00:00",
   "dates": {
     "2026-01-01": {
       "date": "2026-01-01",
@@ -5159,12 +5159,12 @@
       "portugal_days": [],
       "local_days": [],
       "saint_hagiographies": [],
-      "liturgical_day": "Sexta-feira da semana II",
-      "saints": [
-        "S. Dâmaso I, papa – MF"
-      ],
-      "gospel": "Mt 11, 16-19",
-      "liturgy_url": "https://liturgia.pt/liturgiadiaria/dia.php?data=2026-12-11"
+      "liturgical_day": "",
+      "saints": [],
+      "gospel": "",
+      "liturgy_url": "https://liturgia.pt/liturgiadiaria/dia.php?data=2026-12-11",
+      "passo_page_url": "https://passo-a-rezar.net/reprodutor/2026-12-11",
+      "passo_audio_url": "https://rezando.es/public/passoarezar/oraciones/2332/o.mp3"
     },
     "2026-12-12": {
       "date": "2026-12-12",
