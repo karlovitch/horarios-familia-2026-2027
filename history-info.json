@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T18:53:04.061629+00:00",
+  "generated_at": "2026-12-13T18:22:04.350124+00:00",
   "dates": {
     "01-01": {
       "world": [
@@ -47579,7 +47579,128 @@
       "portugal": []
     },
     "12-13": {
-      "world": [],
+      "world": [
+        {
+          "year": "1294",
+          "text": "Papa Celestino V renuncia ao papado após apenas cinco meses para retornar à sua vida anterior como um eremita asceta .",
+          "source_url": "https://pt.wikipedia.org/wiki/Papa_Celestino_V"
+        },
+        {
+          "year": "1545",
+          "text": "Início do Concílio de Trento .",
+          "source_url": "https://pt.wikipedia.org/wiki/Contrarreforma"
+        },
+        {
+          "year": "1577",
+          "text": "Francis Drake zarpa de Plymouth , Inglaterra, em sua viagem ao redor do Terra . [ 1 ]",
+          "source_url": "https://pt.wikipedia.org/wiki/13_de_dezembro"
+        },
+        {
+          "year": "1642",
+          "text": "Abel Tasman é o primeiro europeu registrado a avistar a Nova Zelândia . [ 2 ]",
+          "source_url": "https://pt.wikipedia.org/wiki/13_de_dezembro"
+        },
+        {
+          "year": "1818",
+          "text": "Cirilo VI de Constantinopla renuncia de sua posição como Patriarca Ecumênico.",
+          "source_url": "https://pt.wikipedia.org/wiki/Cirilo_VI_de_Constantinopla"
+        },
+        {
+          "year": "1831",
+          "text": "Eclode a Setembrada , levante anti-lusitano ocorrido nas províncias brasileiras de Maranhão e Pernambuco . O principal objetivo do movimento era a saída definitiva dos portugueses do Brasil (na época independente de Portugal há quase uma década), mas como não tinha objetivos políticos bem definidos, não obteve sucesso.",
+          "source_url": ""
+        },
+        {
+          "year": "1838",
+          "text": "Início da Balaiada , no Maranhão , uma revolta popular e social.",
+          "source_url": "https://pt.wikipedia.org/wiki/Balaiada"
+        },
+        {
+          "year": "1862",
+          "text": "Guerra Civil dos Estados Unidos : na Batalha de Fredericksburg , o general separatista confederado Robert E. Lee derrota o major-general legalista da União, Ambrose Burnside.",
+          "source_url": "https://pt.wikipedia.org/wiki/13_de_dezembro"
+        },
+        {
+          "year": "1865",
+          "text": "Guerra do Paraguai : o Paraguai declara guerra ao Brasil .",
+          "source_url": "https://pt.wikipedia.org/wiki/Cronologia_da_Guerra_do_Paraguai"
+        },
+        {
+          "year": "1867",
+          "text": "Uma bomba feniana explode em Clerkenwell, Londres, capital do Reino Unido, matando seis pessoas.",
+          "source_url": "https://pt.wikipedia.org/wiki/13_de_dezembro"
+        },
+        {
+          "year": "1938",
+          "text": "Holocausto : o campo de concentração de Neuengamme é inaugurado no distrito de Bergedorf, em Hamburgo , Alemanha.",
+          "source_url": "https://pt.wikipedia.org/wiki/13_de_dezembro"
+        },
+        {
+          "year": "1939",
+          "text": "Segunda Guerra Mundial: Batalha do Rio da Prata : o capitão alemão Hans Langsdorff , do cruzador pesado Admiral Graf Spee se envolve com os cruzadores da Marinha Real Britânica HMS Exeter , HMS Ajax e HMS Achilles .",
+          "source_url": "https://pt.wikipedia.org/wiki/1939"
+        },
+        {
+          "year": "1941",
+          "text": "O primeiro poço de exploração comercial de petróleo do Brasil é descoberto no estado da Bahia .",
+          "source_url": "https://pt.wikipedia.org/wiki/O_petr%C3%B3leo_%C3%A9_nosso"
+        },
+        {
+          "year": "1943",
+          "text": "Segunda Guerra Mundial: Massacre de Calávrita pelas forças de ocupação alemãs na Grécia.",
+          "source_url": "https://pt.wikipedia.org/wiki/Mortos_na_Segunda_Guerra_Mundial"
+        },
+        {
+          "year": "1949",
+          "text": "O Knesset vota para mudar a capital de Israel para Jerusalém .",
+          "source_url": "https://pt.wikipedia.org/wiki/13_de_dezembro"
+        },
+        {
+          "year": "1959",
+          "text": "O arcebispo Makarios III torna-se o primeiro presidente de Chipre .",
+          "source_url": "https://pt.wikipedia.org/wiki/Rep%C3%BAblica_Turca_de_Chipre_do_Norte"
+        },
+        {
+          "year": "1960",
+          "text": "Enquanto o imperador Haile Selassie , da Etiópia, visita o Brasil, seus guarda-costas imperiais tomam a capital e o proclamam deposto e seu filho, o príncipe herdeiro Asfa Wossen , imperador.",
+          "source_url": "https://pt.wikipedia.org/wiki/13_de_dezembro"
+        },
+        {
+          "year": "1962",
+          "text": "A NASA lança o Relay 1 , o primeiro satélite de comunicações de repetidor ativo em órbita.",
+          "source_url": "https://pt.wikipedia.org/wiki/13_de_dezembro"
+        },
+        {
+          "year": "1967",
+          "text": "Constantino II da Grécia tenta um contra-golpe mal sucedido contra a Ditadura dos coronéis .",
+          "source_url": "https://pt.wikipedia.org/wiki/Lista_de_golpes_de_Estado_e_tentativas_de_golpe"
+        },
+        {
+          "year": "1968",
+          "text": "O presidente do Brasil, Artur da Costa e Silva , emite o AI-5 (Ato Institucional n.º 5), possibilitando ao governo decretar e suspender o habeas corpus .",
+          "source_url": "https://pt.wikipedia.org/wiki/13_de_dezembro"
+        },
+        {
+          "year": "1972",
+          "text": "Programa Apollo : Eugene Cernan e Harrison Schmitt iniciam a terceira e última atividade extraveicular (EVA) ou \"Moonwalk\" da Apollo 17. Até hoje, eles são os últimos humanos a pisar na Lua .",
+          "source_url": "https://pt.wikipedia.org/wiki/13_de_dezembro"
+        },
+        {
+          "year": "1974",
+          "text": "Malta torna-se uma república dentro da Comunidade das Nações .",
+          "source_url": "https://pt.wikipedia.org/wiki/Commonwealth"
+        },
+        {
+          "year": "2002",
+          "text": "Ampliação da União Europeia : A UE anuncia que Chipre , República Tcheca , Estônia , Hungria , Letônia , Lituânia , Malta , Polônia , Eslováquia e Eslovênia se tornarão membros em 1º de maio de 2004.",
+          "source_url": "https://pt.wikipedia.org/wiki/13_de_dezembro"
+        },
+        {
+          "year": "2003",
+          "text": "Guerra do Iraque : Operação Red Dawn : o ex-presidente do Iraque, Saddam Hussein , é capturado perto de sua cidade natal, Tikrit .",
+          "source_url": ""
+        }
+      ],
       "portugal": []
     },
     "12-14": {
