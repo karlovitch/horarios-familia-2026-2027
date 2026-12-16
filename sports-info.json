@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T08:04:13.773792+00:00",
+  "generated_at": "2026-12-16T14:51:49.546591+00:00",
   "timezone_note": "Horas apresentadas na app no fuso horário local do dispositivo. Durante jogos de futebol, o resultado/estado é atualizado a partir do Flashscore; resultados finais ficam guardados.",
   "sources": [
     "https://www.zerozero.pt/equipa/fc-porto/agenda",
@@ -3458,6 +3458,32 @@
       "channel": "DAZN Portugal",
       "match_url": null,
       "source_url": "https://www.laliga.com/en-ES/clubs/real-madrid/next-matches"
+    },
+    {
+      "date": "2027-01-09",
+      "start": "2027-01-09T20:00:00Z",
+      "entity": "Real Madrid",
+      "sport": "Futebol",
+      "home": "Real Madrid",
+      "away": "Levante UD",
+      "competition": "LALIGA EA SPORTS",
+      "location": "Estádio Santiago Bernabéu, Madrid, Espanha",
+      "channel": "DAZN Portugal",
+      "match_url": null,
+      "source_url": "https://www.laliga.com/en-ES/clubs/real-madrid/next-matches"
+    },
+    {
+      "date": "2027-01-09",
+      "start": "2027-01-09T20:00:00Z",
+      "entity": "Real Madrid",
+      "sport": "Futebol",
+      "home": "Real Madrid",
+      "away": "Levante",
+      "competition": "La Liga",
+      "location": "Estadio Santiago Bernabéu, Madrid, Espanha",
+      "channel": "DAZN Portugal",
+      "match_url": null,
+      "source_url": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-masculino"
     },
     {
       "date": "2027-01-10",
