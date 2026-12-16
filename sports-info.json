@@ -3404,7 +3404,8 @@
       "channel": "DAZN Portugal",
       "match_url": null,
       "source_url": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-masculino",
-      "flashscore_mid": "xU20ETSP"
+      "flashscore_mid": "xU20ETSP",
+      "status": "scheduled"
     },
     {
       "date": "2026-12-20",
