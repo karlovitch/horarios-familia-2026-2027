@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T23:47:04.026693+00:00",
+  "generated_at": "2026-12-17T10:30:04.823613+00:00",
   "dates": {
     "01-01": {
       "world": [
@@ -48095,7 +48095,128 @@
       "portugal": []
     },
     "12-17": {
-      "world": [],
+      "world": [
+        {
+          "year": "1538",
+          "text": "O Papa Paulo III excomunga o rei Henrique VIII da Inglaterra .",
+          "source_url": "https://pt.wikipedia.org/wiki/17_de_dezembro"
+        },
+        {
+          "year": "1548",
+          "text": "Criado o Regimento do Governador-Geral , é considerado como a primeira Constituição do Brasil Colonial.",
+          "source_url": "https://pt.wikipedia.org/wiki/Lista_de_governadores-gerais_do_Brasil"
+        },
+        {
+          "year": "1583",
+          "text": "Guerra de Colônia na atual Alemanha: as forças sob o comando de Ernesto, Eleitor da Baviera derrotam as tropas de Gebardo, Senescal de Waldburg no Cerco de Godesberg .",
+          "source_url": "https://pt.wikipedia.org/wiki/17_de_dezembro"
+        },
+        {
+          "year": "1586",
+          "text": "Go-Yōzei torna-se imperador do Japão .",
+          "source_url": "https://pt.wikipedia.org/wiki/17_de_dezembro"
+        },
+        {
+          "year": "1718",
+          "text": "Guerra da Quádrupla Aliança : a Grã-Bretanha declara guerra à Espanha.",
+          "source_url": "https://pt.wikipedia.org/wiki/Carlos_III_de_Espanha"
+        },
+        {
+          "year": "1777",
+          "text": "Revolução Americana : A França é a primeira nação a reconhecer a independência dos Estados Unidos .",
+          "source_url": "https://pt.wikipedia.org/wiki/Guerra_de_Independ%C3%AAncia_dos_Estados_Unidos"
+        },
+        {
+          "year": "1790",
+          "text": "A Pedra do Sol (que contém o calendário asteca) é descoberta em El Zócalo, na Cidade do México, Vice-Reino de Nova Espanha, Império Espanhol.",
+          "source_url": "https://pt.wikipedia.org/wiki/Civiliza%C3%A7%C3%A3o_asteca"
+        },
+        {
+          "year": "1792",
+          "text": "Por ordem de D. Maria I , Rainha de Portugal , foi fundada a Real Academia de Artilharia, Fortificação e Desenho , primeira escola de engenharia das Américas e terceira do mundo, sendo antecedido apenas por escolas do mesmo gênero fundadas na França (1747) e em Portugal (1790). Tal instituição é reconhecida como ancestral comum do Instituto Militar de Engenharia (IME) e da Escola Politécnica da Universidade Federal do Rio de Janeiro .",
+          "source_url": "https://pt.wikipedia.org/wiki/17_de_dezembro"
+        },
+        {
+          "year": "1807",
+          "text": "Guerras Napoleônicas : a França emite o Decreto de Milão , que confirma o Bloqueio Continental .",
+          "source_url": "https://pt.wikipedia.org/wiki/17_de_dezembro"
+        },
+        {
+          "year": "1819",
+          "text": "Simão Bolívar declara a independência da República da Colômbia (chamada de Grã-Colômbia pelos historiadores para a diferenciar do país atual ) em Angostura (hoje Ciudad Bolívar na Venezuela ).",
+          "source_url": "https://pt.wikipedia.org/wiki/17_de_dezembro"
+        },
+        {
+          "year": "1862",
+          "text": "Guerra Civil dos Estados Unidos : o general Ulysses S. Grant emite a Ordem Geral nº 11 , expulsando os judeus de partes do estados estadunidenses de Tenessi , Mississípi e Kentucky .",
+          "source_url": "https://pt.wikipedia.org/wiki/17_de_dezembro"
+        },
+        {
+          "year": "1865",
+          "text": "Primeira execução da Sinfonia Inacabada de Franz Schubert .",
+          "source_url": "https://pt.wikipedia.org/wiki/Franz_Liszt"
+        },
+        {
+          "year": "1892",
+          "text": "É publicada a primeira edição da revista norte-americana de moda e estilo de vida Vogue .",
+          "source_url": "https://pt.wikipedia.org/wiki/Vogue_%28revista%29"
+        },
+        {
+          "year": "1903",
+          "text": "História da aviação : primeiro voo de aeroplano dos Irmãos Wright .",
+          "source_url": "https://pt.wikipedia.org/wiki/Irm%C3%A3os_Wright"
+        },
+        {
+          "year": "1907",
+          "text": "Ugyen Wangchuck é coroado primeiro rei do Butão .",
+          "source_url": "https://pt.wikipedia.org/wiki/17_de_dezembro"
+        },
+        {
+          "year": "1926",
+          "text": "Antanas Smetona assume o poder na Lituânia quando o golpe de Estado de 1926 é bem-sucedido.",
+          "source_url": "https://pt.wikipedia.org/wiki/Lista_de_golpes_de_Estado_e_tentativas_de_golpe"
+        },
+        {
+          "year": "1935",
+          "text": "Primeiro voo do Douglas DC-3 .",
+          "source_url": "https://pt.wikipedia.org/wiki/Douglas_DC-3"
+        },
+        {
+          "year": "1938",
+          "text": "Otto Hahn descobre a fissão nuclear do elemento pesado urânio , a base científica e tecnológica da energia nuclear .",
+          "source_url": "https://pt.wikipedia.org/wiki/17_de_dezembro"
+        },
+        {
+          "year": "1939",
+          "text": "Segunda Guerra Mundial : o navio de guerra alemão Admiral Graf Spee , comandado pelo capitão Hans Langsdorff é afundado na Batalha do Rio da Prata .",
+          "source_url": "https://pt.wikipedia.org/wiki/Frente_Americana_na_Segunda_Guerra_Mundial"
+        },
+        {
+          "year": "1941",
+          "text": "Segunda Guerra Mundial : Tropas japonesas desembarcam em Bornéu . Primeira Batalha de Sirte : a frota italiana é repelida por forças britânicas. Os Estados Unidos declaram, formalmente, guerra ao Japão",
+          "source_url": "https://pt.wikipedia.org/wiki/17_de_dezembro"
+        },
+        {
+          "year": "1944",
+          "text": "Segunda Guerra Mundial: Batalha do Bulge : Massacre de Malmedy : 84 prisioneiros de guerra americanos são assassinados por tropas alemãs.",
+          "source_url": "https://pt.wikipedia.org/wiki/Massacre_de_Malmedy"
+        },
+        {
+          "year": "1945",
+          "text": "República de Honduras é admitida como Estado-Membro da ONU .",
+          "source_url": "https://pt.wikipedia.org/wiki/Estados-membros_das_Na%C3%A7%C3%B5es_Unidas"
+        },
+        {
+          "year": "1947",
+          "text": "Primeiro voo do bombardeiro estratégico Boeing B-47 Stratojet .",
+          "source_url": "https://pt.wikipedia.org/wiki/Boeing_B-47_Stratojet"
+        },
+        {
+          "year": "1950",
+          "text": "A primeira missão do F-86 Sabre sobre a Coreia.",
+          "source_url": "https://pt.wikipedia.org/wiki/North_American_F-86_Sabre"
+        }
+      ],
       "portugal": [
         {
           "year": "1906",
