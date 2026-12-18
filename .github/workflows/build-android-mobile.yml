@@ -1,0 +1,69 @@
+name: Criar APK para smartphone Android
+
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - "android-mobile/**"
+      - ".github/workflows/build-android-mobile.yml"
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Obter repositório
+        uses: actions/checkout@v4
+      - name: Java 17
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "17"
+      - name: Instalar plataforma Android 35
+        env:
+          ANDROID_HOME: /usr/local/lib/android/sdk
+          ANDROID_SDK_ROOT: /usr/local/lib/android/sdk
+        run: |
+          SDKMANAGER="$(find "$ANDROID_HOME/cmdline-tools" -type f -name sdkmanager | sort -V | tail -1)"
+          test -n "$SDKMANAGER"
+          yes | "$SDKMANAGER" --licenses >/dev/null || true
+          "$SDKMANAGER" "platforms;android-35" "build-tools;35.0.0"
+      - name: Gradle
+        uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: "8.10.2"
+      - name: Preparar ícone
+        run: |
+          mkdir -p android-mobile/app/src/main/res/drawable
+          cp icon-512.png android-mobile/app/src/main/res/drawable/app_icon.png
+      - name: Compilar APK Android
+        run: gradle -p android-mobile :app:assembleRelease --no-daemon
+      - name: Verificar assinatura e compatibilidade
+        run: |
+          cp android-mobile/app/build/outputs/apk/release/app-release.apk HorariosFamilia-Android.apk
+          "$ANDROID_HOME/build-tools/35.0.0/apksigner" verify --verbose --print-certs HorariosFamilia-Android.apk
+          "$ANDROID_HOME/build-tools/35.0.0/aapt" dump badging HorariosFamilia-Android.apk | tee apk-info.txt
+          grep -F "package: name='pt.horariosfamilia.mobile' versionCode='163'" apk-info.txt
+          grep -F "launchable-activity: name='pt.horariosfamilia.mobile.MainActivity'" apk-info.txt
+          grep -F "sdkVersion:'23'" apk-info.txt
+          grep -F "targetSdkVersion:'35'" apk-info.txt
+          if grep -F "application-debuggable" apk-info.txt; then exit 1; fi
+          sha256sum HorariosFamilia-Android.apk
+      - name: Guardar artefacto
+        uses: actions/upload-artifact@v4
+        with:
+          name: HorariosFamilia-Android
+          path: HorariosFamilia-Android.apk
+          if-no-files-found: error
+      - name: Publicar APK
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: android-mobile-v163
+          name: Horários Família — Smartphone Android v163
+          body: "APK para smartphones e tablets Android. Abre a versão atual dos Horários Família e recebe automaticamente as atualizações do conteúdo web. Aplicação separada da versão Android TV."
+          make_latest: false
+          overwrite_files: true
+          files: HorariosFamilia-Android.apk
