@@ -271,6 +271,12 @@ window.__CARLOS_PROFESSIONAL_EVENTS__ = [
     "turma": "8.º B"
   },
   {
+    "date": "2027-01-12",
+    "kind": "avaliacao",
+    "title": "QA — Questão de Aula — 9.º B",
+    "turma": "9.º B"
+  },
+  {
     "date": "2027-01-13",
     "kind": "avaliacao",
     "title": "QA — Questão de Aula — 9.º A",
