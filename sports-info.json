@@ -3422,7 +3422,12 @@
       "location": "Local a confirmar",
       "channel": "DAZN Portugal",
       "match_url": null,
-      "source_url": "https://www.laliga.com/en-ES/clubs/real-madrid/next-matches"
+      "source_url": "https://www.laliga.com/en-ES/clubs/real-madrid/next-matches",
+      "espn_event_id": "401882763",
+      "espn_league": "esp.1",
+      "home_score": 0,
+      "away_score": 0,
+      "status": "scheduled"
     },
     {
       "date": "2026-12-20",
@@ -3435,7 +3440,12 @@
       "location": "Estadio Abanca-Riazor",
       "channel": "DAZN Portugal",
       "match_url": null,
-      "source_url": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-masculino"
+      "source_url": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-masculino",
+      "espn_event_id": "401882763",
+      "espn_league": "esp.1",
+      "home_score": 0,
+      "away_score": 0,
+      "status": "scheduled"
     },
     {
       "date": "2027-01-03",
