@@ -3475,7 +3475,7 @@
     },
     {
       "date": "2027-01-06",
-      "start": null,
+      "start": "2027-01-06T20:00:00Z",
       "entity": "Real Madrid",
       "sport": "Futebol",
       "home": "CE Europa",
@@ -3489,7 +3489,7 @@
     },
     {
       "date": "2027-01-06",
-      "start": null,
+      "start": "2027-01-06T20:00:00Z",
       "entity": "Real Madrid",
       "sport": "Futebol",
       "home": "Europa",
