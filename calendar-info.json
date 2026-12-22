@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T11:47:33+00:00",
+  "generated_at": "2026-12-22T11:34:25+00:00",
   "dates": {
     "2026-01-01": {
       "date": "2026-01-01",
@@ -5313,10 +5313,12 @@
       ],
       "local_days": [],
       "saint_hagiographies": [],
-      "liturgical_day": "Terça-feira da semana IV",
+      "liturgical_day": "",
       "saints": [],
-      "gospel": "Lc 1, 46-56",
-      "liturgy_url": "https://liturgia.pt/liturgiadiaria/dia.php?data=2026-12-22"
+      "gospel": "",
+      "liturgy_url": "https://liturgia.pt/liturgiadiaria/dia.php?data=2026-12-22",
+      "passo_page_url": "https://passo-a-rezar.net/reprodutor/2026-12-22",
+      "passo_audio_url": "https://rezando.es/public/passoarezar/oraciones/2343/o.mp3"
     },
     "2026-12-23": {
       "date": "2026-12-23",
