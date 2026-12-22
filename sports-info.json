@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T03:52:42.132727+00:00",
+  "generated_at": "2026-12-22T17:45:12.608730+00:00",
   "timezone_note": "Horas apresentadas na app no fuso horário local do dispositivo. Durante jogos de futebol, o resultado/estado é atualizado a partir do Flashscore; resultados finais ficam guardados.",
   "sources": [
     "https://www.zerozero.pt/equipa/fc-porto/agenda",
@@ -48,7 +48,7 @@
     {
       "url": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-masculino",
       "ok": true,
-      "events_found": 12
+      "events_found": 13
     },
     {
       "url": "https://www.zerozero.pt/competicao/mundial-hoquei-patins",
@@ -3446,6 +3446,19 @@
       "home_score": 0,
       "away_score": 3,
       "status": "finished"
+    },
+    {
+      "date": "2026-12-30",
+      "start": "2026-12-30T16:00:00Z",
+      "entity": "Real Madrid",
+      "sport": "Futebol",
+      "home": "Europa-Real Madrid en los octavos de final de la Copa del Rey",
+      "away": "Próximos eventos",
+      "competition": "La Liga",
+      "location": "Ciudad Real Madrid",
+      "channel": "DAZN Portugal",
+      "match_url": null,
+      "source_url": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-masculino"
     },
     {
       "date": "2027-01-03",
