@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T11:27:48+00:00",
+  "generated_at": "2026-12-24T11:27:37+00:00",
   "dates": {
     "2026-01-01": {
       "date": "2026-01-01",
@@ -5341,10 +5341,12 @@
       "portugal_days": [],
       "local_days": [],
       "saint_hagiographies": [],
-      "liturgical_day": "Quinta-feira da semana IV",
+      "liturgical_day": "",
       "saints": [],
-      "gospel": "Lc 1, 67-79",
-      "liturgy_url": "https://liturgia.pt/liturgiadiaria/dia.php?data=2026-12-24"
+      "gospel": "",
+      "liturgy_url": "https://liturgia.pt/liturgiadiaria/dia.php?data=2026-12-24",
+      "passo_page_url": "https://passo-a-rezar.net/reprodutor/2026-12-24",
+      "passo_audio_url": "https://rezando.es/public/passoarezar/oraciones/2345/o.mp3"
     },
     "2026-12-25": {
       "date": "2026-12-25",
