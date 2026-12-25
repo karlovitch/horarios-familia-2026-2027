@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T10:54:04.106552+00:00",
+  "generated_at": "2026-12-25T11:04:03.131530+00:00",
   "dates": {
     "01-01": {
       "world": [
@@ -49216,7 +49216,128 @@
       ]
     },
     "12-25": {
-      "world": [],
+      "world": [
+        {
+          "year": "1000",
+          "text": "Fundação do Reino da Hungria como um reino cristão por Estêvão I .",
+          "source_url": "https://pt.wikipedia.org/wiki/Est%C3%AAv%C3%A3o_I_da_Hungria"
+        },
+        {
+          "year": "1100",
+          "text": "Balduíno de Bolonha é coroado o primeiro rei de Jerusalém na Igreja da Natividade em Belém. [ 3 ]",
+          "source_url": "https://pt.wikipedia.org/wiki/25_de_dezembro"
+        },
+        {
+          "year": "1013",
+          "text": "Sweyn Forkbeard assume o controle do Danelaw e é proclamado rei da Inglaterra .",
+          "source_url": "https://pt.wikipedia.org/wiki/25_de_dezembro"
+        },
+        {
+          "year": "1025",
+          "text": "Coroação de Miecislau II Lamberto como rei da Polônia.",
+          "source_url": "https://pt.wikipedia.org/wiki/Miecislau_II_da_Pol%C3%B3nia"
+        },
+        {
+          "year": "1046",
+          "text": "Henrique III é coroado imperador do Sacro Império Romano-Germânico pelo Papa Clemente II .",
+          "source_url": "https://pt.wikipedia.org/wiki/Lista_de_imperadores_do_Sacro_Imp%C3%A9rio_Romano-Germ%C3%A2nico"
+        },
+        {
+          "year": "1066",
+          "text": "Guilherme da Normandia é coroado rei de Inglaterra na Abadia de Westminster .",
+          "source_url": "https://pt.wikipedia.org/wiki/Guilherme_I_de_Inglaterra"
+        },
+        {
+          "year": "1076",
+          "text": "Coroação de Boleslau II, o Generoso , como rei da Polônia.",
+          "source_url": "https://pt.wikipedia.org/wiki/Boleslau_II_da_Pol%C3%B3nia"
+        },
+        {
+          "year": "1100",
+          "text": "Balduíno de Bolonha é coroado primeiro rei de Jerusalém na Basílica da Natividade .",
+          "source_url": "https://pt.wikipedia.org/wiki/25_de_dezembro"
+        },
+        {
+          "year": "1130",
+          "text": "Conde Rogério II da Sicília é coroado o primeiro rei da Sicília .",
+          "source_url": "https://pt.wikipedia.org/wiki/Rog%C3%A9rio_II_da_Sic%C3%ADlia"
+        },
+        {
+          "year": "1137",
+          "text": "Leonor da Aquitânia é coroada rainha consorte da França em Burges .",
+          "source_url": "https://pt.wikipedia.org/wiki/Leonor_da_Aquit%C3%A2nia"
+        },
+        {
+          "year": "1261",
+          "text": "João IV Láscaris do restaurado Império Bizantino é deposto e cego por ordens de seu cogovernante Miguel VIII Paleólogo .",
+          "source_url": "https://pt.wikipedia.org/wiki/25_de_dezembro"
+        },
+        {
+          "year": "1492",
+          "text": "A carraca Santa Maria , comandada por Cristóvão Colombo , bate em um recife ao largo do Haiti devido a uma vigilância inadequada.",
+          "source_url": "https://pt.wikipedia.org/wiki/25_de_dezembro"
+        },
+        {
+          "year": "1559",
+          "text": "Papa Pio IV é eleito , quatro meses após a morte de seu antecessor",
+          "source_url": "https://pt.wikipedia.org/wiki/Bas%C3%ADlica_de_S%C3%A3o_Pedro"
+        },
+        {
+          "year": "1599",
+          "text": "É fundada no Rio Grande do Norte a capital do estado Natal , assim nomeada por causa do feriado celebrado no dia de sua fundação.",
+          "source_url": "https://pt.wikipedia.org/wiki/Natal_%28Rio_Grande_do_Norte%29"
+        },
+        {
+          "year": "1724",
+          "text": "J. S. Bach lidera a primeira apresentação de Gelobet seist du, Jesu Christ , BWV 91, em Leipzig , baseado no hino de Natal de Lutero de 1524. [ 4 ]",
+          "source_url": "https://pt.wikipedia.org/wiki/25_de_dezembro"
+        },
+        {
+          "year": "1758",
+          "text": "O cometa Halley é avistado por Johann Georg Palitzsch , confirmando a previsão de Edmund Halley sobre sua passagem. Esta foi a primeira passagem de um cometa prevista com antecedência.",
+          "source_url": "https://pt.wikipedia.org/wiki/25_de_dezembro"
+        },
+        {
+          "year": "1766",
+          "text": "Os mapuches no Chile lançam uma série de ataques surpresa contra os espanhóis, iniciando a revolta mapuche de 1766 .",
+          "source_url": "https://pt.wikipedia.org/wiki/25_de_dezembro"
+        },
+        {
+          "year": "1776",
+          "text": "Guerra de Independência dos Estados Unidos : George Washington e o Exército Continental cruzam o rio Delaware à noite para atacar as forças que serviam ao Império Britânico em Trenton, Nova Jersey , no dia seguinte. [ 5 ]",
+          "source_url": "https://pt.wikipedia.org/wiki/25_de_dezembro"
+        },
+        {
+          "year": "1809",
+          "text": "Dr. Ephraim McDowell realiza a primeira ovarioctomia , removendo um tumor de 22 libras .",
+          "source_url": "https://pt.wikipedia.org/wiki/25_de_dezembro"
+        },
+        {
+          "year": "1831",
+          "text": "Começa a Grande Revolta dos Escravos da Jamaica ; quase 20% dos escravos da ilha se mobilizam em uma luta fracassada pela liberdade.",
+          "source_url": "https://pt.wikipedia.org/wiki/25_de_dezembro"
+        },
+        {
+          "year": "1837",
+          "text": "Segunda Guerra Seminole : o general americano Zachary Taylor lidera 1 100 soldados contra os Seminoles na Batalha do Lago Okeechobee. [ 6 ]",
+          "source_url": "https://pt.wikipedia.org/wiki/Zachary_Taylor"
+        },
+        {
+          "year": "1868",
+          "text": "Indultos para ex- confederados : o presidente dos Estados Unidos, Andrew Johnson , concede um perdão incondicional a todos os veteranos confederados. [ 7 ]",
+          "source_url": "https://pt.wikipedia.org/wiki/Lista_de_pessoas_que_receberam_perd%C3%A3o_ou_clem%C3%AAncia_do_presidente_dos_Estados_Unidos"
+        },
+        {
+          "year": "1870",
+          "text": "O Idílio Siegfried de Wagner é apresentado pela primeira vez. [ 8 ]",
+          "source_url": "https://pt.wikipedia.org/wiki/25_de_dezembro"
+        },
+        {
+          "year": "1881",
+          "text": "Primeiro voo no Brasil, em Belém, de um balão dirigível, Le Victoria , e segundo voo no mundo por Júlio César Ribeiro de Sousa .",
+          "source_url": "https://pt.wikipedia.org/wiki/25_de_dezembro"
+        }
+      ],
       "portugal": [
         {
           "year": "s/d",
