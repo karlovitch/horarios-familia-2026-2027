@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T10:57:50+00:00",
+  "generated_at": "2026-12-27T11:09:09+00:00",
   "dates": {
     "2026-01-01": {
       "date": "2026-01-01",
@@ -5385,10 +5385,12 @@
       "portugal_days": [],
       "local_days": [],
       "saint_hagiographies": [],
-      "liturgical_day": "DOMINGO dentro da Oitava do Natal",
+      "liturgical_day": "",
       "saints": [],
-      "gospel": "Lc 2, 22-40 ou Lc 2, 22. 39-40",
-      "liturgy_url": "https://liturgia.pt/liturgiadiaria/dia.php?data=2026-12-27"
+      "gospel": "",
+      "liturgy_url": "https://liturgia.pt/liturgiadiaria/dia.php?data=2026-12-27",
+      "passo_page_url": "https://passo-a-rezar.net/reprodutor/2026-12-27",
+      "passo_audio_url": "https://rezando.es/public/passoarezar/oraciones/2348/o.mp3"
     },
     "2026-12-28": {
       "date": "2026-12-28",
