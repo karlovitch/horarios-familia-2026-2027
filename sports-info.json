@@ -3458,7 +3458,10 @@
       "location": "Ciudad Real Madrid",
       "channel": "DAZN Portugal",
       "match_url": null,
-      "source_url": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-masculino"
+      "source_url": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-masculino",
+      "status": "live",
+      "period": "LIVE",
+      "status_updated_at": 1798653512
     },
     {
       "date": "2027-01-03",
