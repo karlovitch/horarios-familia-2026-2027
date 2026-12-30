@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T12:30:32+00:00",
+  "generated_at": "2026-12-30T11:51:39+00:00",
   "dates": {
     "2026-01-01": {
       "date": "2026-01-01",
@@ -5427,10 +5427,12 @@
       "portugal_days": [],
       "local_days": [],
       "saint_hagiographies": [],
-      "liturgical_day": "Quarta-FEIRA, 6.º dia dentro da Oitava do Natal",
+      "liturgical_day": "",
       "saints": [],
-      "gospel": "Lc 2, 36-40",
-      "liturgy_url": "https://liturgia.pt/liturgiadiaria/dia.php?data=2026-12-30"
+      "gospel": "",
+      "liturgy_url": "https://liturgia.pt/liturgiadiaria/dia.php?data=2026-12-30",
+      "passo_page_url": "https://passo-a-rezar.net/reprodutor/2026-12-30",
+      "passo_audio_url": "https://rezando.es/public/passoarezar/oraciones/2351/o.mp3"
     },
     "2026-12-31": {
       "date": "2026-12-31",
