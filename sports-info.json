@@ -3500,7 +3500,8 @@
       "channel": "Transmissão em Portugal a confirmar",
       "stream_url": null,
       "match_url": null,
-      "source_url": "https://www.laliga.com/en-ES/clubs/real-madrid/next-matches"
+      "source_url": "https://www.laliga.com/en-ES/clubs/real-madrid/next-matches",
+      "flashscore_mid": "h8191llA"
     },
     {
       "date": "2027-01-06",
@@ -3513,7 +3514,8 @@
       "location": "Estadio Nou Sardenya (Barcelona)",
       "channel": "DAZN Portugal",
       "match_url": null,
-      "source_url": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-masculino"
+      "source_url": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-masculino",
+      "flashscore_mid": "h8191llA"
     },
     {
       "date": "2027-01-09",
