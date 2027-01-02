@@ -3475,7 +3475,12 @@
       "channel": "DAZN Portugal",
       "match_url": null,
       "source_url": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-masculino",
-      "flashscore_mid": "0Cy2lfIj"
+      "flashscore_mid": "0Cy2lfIj",
+      "status": "scheduled",
+      "espn_event_id": "401882749",
+      "espn_league": "esp.1",
+      "home_score": 0,
+      "away_score": 0
     },
     {
       "date": "2027-01-03",
@@ -3489,7 +3494,12 @@
       "channel": "DAZN Portugal",
       "match_url": null,
       "source_url": "https://www.laliga.com/en-ES/clubs/real-madrid/next-matches",
-      "flashscore_mid": "0Cy2lfIj"
+      "flashscore_mid": "0Cy2lfIj",
+      "status": "scheduled",
+      "espn_event_id": "401882749",
+      "espn_league": "esp.1",
+      "home_score": 0,
+      "away_score": 0
     },
     {
       "date": "2027-01-06",
@@ -3531,7 +3541,8 @@
       "location": "Estádio Santiago Bernabéu, Madrid, Espanha",
       "channel": "DAZN Portugal",
       "match_url": null,
-      "source_url": "https://www.laliga.com/en-ES/clubs/real-madrid/next-matches"
+      "source_url": "https://www.laliga.com/en-ES/clubs/real-madrid/next-matches",
+      "flashscore_mid": "f7hO0O7D"
     },
     {
       "date": "2027-01-09",
@@ -3544,7 +3555,8 @@
       "location": "Estadio Santiago Bernabéu, Madrid, Espanha",
       "channel": "DAZN Portugal",
       "match_url": null,
-      "source_url": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-masculino"
+      "source_url": "https://www.realmadrid.com/es-ES/futbol/primer-equipo-masculino",
+      "flashscore_mid": "f7hO0O7D"
     },
     {
       "date": "2027-01-10",
