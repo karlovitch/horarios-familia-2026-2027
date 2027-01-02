@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T12:47:12+00:00",
+  "generated_at": "2027-01-02T11:28:22+00:00",
   "dates": {
     "2026-01-01": {
       "date": "2026-01-01",
@@ -5470,18 +5470,13 @@
       "european_days": [],
       "portugal_days": [],
       "local_days": [],
-      "saint_hagiographies": [
-        {
-          "name": "ss basilio magno e gregorio nazianzeno bispos e doutores da ig.html",
-          "url": "https://www.vaticannews.va/pt/santo-do-dia/01/02/ss--basilio-magno-e-gregorio-nazianzeno--bispos-e-doutores-da-ig.html"
-        }
-      ],
-      "liturgical_day": "Sábado do Tempo do Natal",
-      "saints": [
-        "Santos Basílio Magno e Gregório de Nazianzo,"
-      ],
+      "saint_hagiographies": [],
+      "liturgical_day": "",
+      "saints": [],
       "gospel": "",
-      "liturgy_url": "https://liturgia.pt/liturgiadiaria/dia.php?data=2027-1-2"
+      "liturgy_url": "https://liturgia.pt/liturgiadiaria/dia.php?data=2027-1-2",
+      "passo_page_url": "https://passo-a-rezar.net/reprodutor/2027-01-02",
+      "passo_audio_url": "https://rezando.es/public/passoarezar/oraciones/2354/o.mp3"
     },
     "2027-01-03": {
       "date": "2027-01-03",
